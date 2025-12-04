@@ -1,0 +1,40 @@
+12/4/25
+
+where,group,having,sort-ascending and desending,limit,distict.
+
+database structure making and table structure making,normalization-1,2,3
+joins and subuerys 
+
+todays topic subuerys
+
+1.a sub querys is a query inside another query,
+it runs first,produces a value/table, and the outer query uses that result.
+
+select * from tablename where salary > 10000
+ 
+to filter rows based on another table,to replace joins in small cases,to find dynamic values,to check the existence of related data,sub queries helps us to make queries smart and flexible.
+
+SCALER SUBQUERYS
+return one value
+used where and select condition
+inner querys returns the single value
+
+COLUMN SUBQUERYS
+column returns one coulmn multiple rows
+
+
+ROW SUBQUERYS
+
+TABLE SUBQUERYS
+we can use it when there or tha codition is used
+
+DDL-database creation,table creation-data Types-constraints-pk-fk-cmds-add change rename create-alter
+
+10 task in normalization methods - table creation 
+JOINS -- CMDS - inner join,left join,right join,cross,join full outer join,self join.
+ 
+SUBQUERYS -single statements querys,multy statements querys
+ insert,ubdate,delete,-triggers 2 or more tablels
+
+ TASK 
+ check the website 
